@@ -10,29 +10,29 @@ class DotfilesRs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.1/dotfiles-v3.0.1-aarch64-apple-darwin.tar.gz"
-      sha256 "e2af2393096ba0bd532a658c9f09bc6dee772f203ebd316e058b83ef3239a5eb"
+      url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.2/dotfiles-v3.0.2-aarch64-apple-darwin.tar.gz"
+      sha256 "44056dc2531c35d018807c462b940bc657ace8189ac5f5f9f2a67a0ced6473b6"
     end
 
     on_intel do
-      url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.1/dotfiles-v3.0.1-x86_64-apple-darwin.tar.gz"
-      sha256 "d83cfd46b992e01571c4751bf646766798004f9e3cf9c2506a2596d3ebfc012f"
+      url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.2/dotfiles-v3.0.2-x86_64-apple-darwin.tar.gz"
+      sha256 "4961e24a00d87d98c6569448344302ff89248dd2943579f6c519f4a886569c7a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.1/dotfiles-v3.0.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "08617fcaff2293c32bbec0ad8c2789cb97636fdbf3894367753f9c372560f655"
+      url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.2/dotfiles-v3.0.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "784bf9e0a5b5735db10cd7ce26d5db21f33903aa6955398f6e8863c1e4d27f78"
     end
 
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.1/dotfiles-v3.0.1-aarch64-unknown-linux-gnu.tar.gz"
-        sha256 "e816573b2e46c23077dade5c26b980a78087252639894baa9b63a09b35d9cf93"
+        url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.2/dotfiles-v3.0.2-aarch64-unknown-linux-gnu.tar.gz"
+        sha256 "01710e1ff5c4816579ccbea2adf122fc13c2c2c17a439adb1aef71feb47f460a"
       else
-        url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.1/dotfiles-v3.0.1-armv7-unknown-linux-gnueabihf.tar.gz"
-        sha256 "6f639e0b1de3d2d15678c6e13cca23a2828166536a40b8a85bcd038335371075"
+        url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.2/dotfiles-v3.0.2-armv7-unknown-linux-gnueabihf.tar.gz"
+        sha256 "6e50a40f711de876d773ee342f6bcc0ceea82d9000b2f3af21d1b02251754520"
       end
     end
   end
@@ -42,6 +42,6 @@ class DotfilesRs < Formula
   end
 
   test do
-    assert_match "dotfiles", shell_output("#{bin}/dotfiles --version")
+    assert_match version.to_s, shell_output("#{bin}/dotfiles --version")
   end
 end
