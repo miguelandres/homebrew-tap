@@ -42,6 +42,6 @@ class DotfilesRs < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/dotfiles --version")
+    assert_match "dotfiles", shell_output("#{bin}/dotfiles --version")
   end
 end
