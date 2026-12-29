@@ -1,8 +1,8 @@
 class DotfilesRs < Formula
   desc "Dotfiles management framework"
   homepage "https://github.com/miguelandres/dotfiles"
-  url "https://github.com/miguelandres/dotfiles-rs/releases/download/v2.1.0/dotfiles-v2.1.0-all_binaries.tar.gz"
-  sha256 "04ef8718f5240410edde3e21204466d382acf77053f500ee222fca543f5cd4d6"
+  url "https://github.com/miguelandres/dotfiles-rs/releases/download/v3.0.1/dotfiles-v3.0.1-all_binaries.tar.gz"
+  sha256 "f5e8b5ad6b33598bbe1866af1bfc10a63019be23e95e26cda0bfd3f4a69719c4"
   license "MIT"
 
   def install
